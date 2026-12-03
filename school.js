@@ -118,6 +118,66 @@ window.SCHOOL = {
    "kind": "dorm",
    "goal": 3,
    "xp": 80
+  },
+  {
+   "id": "labs",
+   "t": [
+    "연구동 4곳 들여다보기",
+    "Peek into 4 research buildings"
+   ],
+   "kind": "lab",
+   "goal": 4,
+   "xp": 120
+  },
+  {
+   "id": "clubs",
+   "t": [
+    "동아리방과 체육 시설 3곳",
+    "3 club rooms and sports spots"
+   ],
+   "kind": "club",
+   "goal": 3,
+   "xp": 75
+  },
+  {
+   "id": "qengr",
+   "t": [
+    "공학 계열 건물 5곳",
+    "5 engineering buildings"
+   ],
+   "rx": "공학|공대|IT|정보|전자|기계|컴퓨터",
+   "goal": 5,
+   "xp": 125
+  },
+  {
+   "id": "qsci",
+   "t": [
+    "자연과학 건물 5곳",
+    "5 natural science buildings"
+   ],
+   "rx": "자연과학|과학관|생명|화학|물리",
+   "goal": 5,
+   "xp": 125
+  },
+  {
+   "id": "qarts",
+   "t": [
+    "예술, 체육 건물 3곳",
+    "3 arts and sports buildings"
+   ],
+   "rx": "예술|음악|미술|디자인|체육관",
+   "goal": 3,
+   "xp": 75
+  },
+  {
+   "id": "qedu",
+   "t": [
+    "사범, 교육 건물 5곳",
+    "5 education buildings"
+   ],
+   "rx": "사범|교육",
+   "goal": 5,
+   "xp": 125
   }
  ],
  "testBuilding": "본관"
