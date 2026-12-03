@@ -233,3 +233,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus l
   ["bokhyeon", "복현회관", "Bokhyeon Hall", "복현회관", null, 3.5],
   ["main", "본관", "Main Building", "본관", null, 3.5]
 ] }, window.SCHOOL.shuttle || {});
+// 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
+window.SCHOOL.menu = [["납작만두", "Flat dumplings (Daegu style)", "🥟", 1.15, 120], ["따로국밥", "Daegu spicy beef soup with rice on the side", "🍲", 1.14, 170]];
