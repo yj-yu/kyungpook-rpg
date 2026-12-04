@@ -481,5 +481,34 @@
     ]
    }
   }
+ ],
+ "clubs": [
+  {
+   "n": "그룹사운드 일렉스",
+   "d": "합주실 문을 열면 드럼 소리가 복도까지 번진다. 공연 날 무대 위 앰프가 뜨겁다.",
+   "en": {
+    "n": "Group Sound ELEX",
+    "d": "Open the practice room door and the drums spill into the hallway. On show day the amps on stage run hot."
+   }
+  },
+  null,
+  {
+   "n": "사진 동아리 사우회",
+   "d": "1969년에 생겼고 2019년에 50주년 사진전을 열었다. 필름 냄새 나는 선배들 사진이 아직 벽에 걸려 있다.",
+   "en": {
+    "n": "Photo club Sawoohoe",
+    "d": "Founded in 1969, it held a 50th anniversary exhibition in 2019. Old prints from past members still hang on the wall."
+   }
+  },
+  null,
+  {
+   "n": "IT대학 코딩 동아리 해달",
+   "d": "코딩이 처음인 사람도 따라올 수 있게 문턱을 낮춘다는 동아리. 모니터 앞에서 같이 버그를 잡는다.",
+   "en": {
+    "n": "IT college coding club Haedal",
+    "d": "A club that lowers the bar for coding beginners. Members hunt bugs together in front of the monitor."
+   }
+  },
+  null
  ]
 }
