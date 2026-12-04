@@ -115,17 +115,18 @@
   {
    "id": "bloom",
    "months": [
+    3,
     4
    ],
    "icon": "🌸",
-   "t": "일청담 봄꽃",
-   "en": "Spring blossoms at Ilcheongdam",
+   "t": "KNU 벚꽃거리 축제",
+   "en": "KNU Cherry Blossom Street Festival",
    "hint": "러브로드 꽃길 따라 인문대학까지 걸어가기",
    "hintEn": "Follow the blossoms down Love Road to the College of Humanities",
    "rx": "인문대학",
    "xp": 50,
-   "say": "일청담 둘레에 꽃 피면 사진 찍는 줄이 생겨요.",
-   "sayEn": "When the flowers open around Ilcheongdam, there's a line for photos."
+   "say": "3월 끝자락이면 일청담 야외무대에서 벚꽃거리 축제가 열려요. 중간고사 전 마지막 숨 고르기죠.",
+   "sayEn": "At the very end of March the Cherry Blossom Street Festival takes over the Ilcheongdam outdoor stage. One last breather before midterms."
   },
   {
    "id": "mid",
@@ -237,5 +238,70 @@
    "say": "졸업식 날 대강당 앞은 꽃집보다 꽃이 많아요.",
    "sayEn": "On graduation day there are more flowers outside the auditorium than in a flower shop."
   }
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {
+    "t": "일청담 분수가 오늘따라 높이 솟는다. 시험 운도 같이 올라간다.",
+    "en": "The Ilcheongdam fountain shoots extra high today, and your exam luck rises with it."
+   },
+   {
+    "t": "밥센터 줄이 딱 세 사람 앞에서 끊긴다.",
+    "en": "The line at the Bap Center ends just three people ahead of you."
+   },
+   {
+    "t": "백양로 플라타너스 그늘이 하루 종일 따라온다. 대구 한여름에도 시원한 날.",
+    "en": "The plane tree shade on Baekyang-ro follows you all day. Cool, even in a Daegu summer."
+   },
+   {
+    "t": "번호로 부르는 공대 건물 사이에서 한 번도 안 헤맨다.",
+    "en": "You won't get lost once among the numbered engineering buildings."
+   },
+   {
+    "t": "러브로드를 혼자 걸어도 좋은 소식이 따라온다.",
+    "en": "Even walking Love Road alone, good news tags along."
+   },
+   {
+    "t": "금란정 마루에 앉으면 막혔던 과제 첫 줄이 풀린다.",
+    "en": "Sit on the Geumnanjeong floor and the first line of that stuck assignment comes to you."
+   }
+  ],
+  "items": [
+   {
+    "i": "🍎",
+    "n": "사과센터 사과 한 알",
+    "en": {
+     "n": "An apple from the Apple Center"
+    }
+   },
+   {
+    "i": "🐂",
+    "n": "호반우 배지",
+    "en": {
+     "n": "Hobanu pin"
+    }
+   },
+   {
+    "i": "🎫",
+    "n": "밥센터 식권",
+    "en": {
+     "n": "Bap Center meal ticket"
+    }
+   },
+   {
+    "i": "🗺️",
+    "n": "지도못 모양 손수건",
+    "en": {
+     "n": "A handkerchief shaped like Jidomot pond"
+    }
+   },
+   {
+    "i": "🌸",
+    "n": "벚꽃거리 축제 엽서",
+    "en": {
+     "n": "Cherry Blossom Street Festival postcard"
+    }
+   }
+  ]
+ }
 }

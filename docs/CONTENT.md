@@ -13,3 +13,4 @@
 
 ## 이야기 길(tales.json)
 - 이야기 길과 명물 찾기(campus-tales.js)는 위 facts.json 출처(일청담, 지도못, 백양로, 러브로드, 금란정, 박물관, 첫 입학식, 중앙도서관)와 lore.json 소재를 다시 엮었다. 새 사실은 넣지 않았다.
+- 행사: https://www.heraldk.com/article/2026032914414940386
