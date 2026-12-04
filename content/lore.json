@@ -56,6 +56,22 @@
   {
    "t": "출석 부르는 날인지 아닌지 계산하다가 결국 다 들어가요.",
    "en": "I calculate whether today's roll call happens, then end up attending anyway."
+  },
+  {
+   "t": "대구 지하철 1호선이랑 버스 갈아타면 학교까지 금방이에요. 북문으로 내리면 밥집이 먼저 반겨요.",
+   "en": "Transfer from Daegu Metro Line 1 to a bus and you're at school in no time. Get off at the north gate and the restaurants greet you first."
+  },
+  {
+   "t": "납작만두에 떡볶이 국물 찍어 먹어 봤어요? 대구 와서 처음 알았어요.",
+   "en": "Ever dipped flat dumplings in tteokbokki sauce? I learned that in Daegu."
+  },
+  {
+   "t": "수성못 야경 보러 가면 시험 끝난 학생들이 다 거기 있어요.",
+   "en": "Go see Suseongmot at night and every student who just finished exams is there."
+  },
+  {
+   "t": "상주캠퍼스 친구는 자전거 도시에서 왔다고 자랑해요. 저는 대구 더위를 자랑해요.",
+   "en": "My friend from the Sangju campus brags about coming from a bicycle city. I brag about Daegu's heat."
   }
  ],
  "near": [
@@ -93,6 +109,61 @@
    "rx": "첨성관|누리관|화목관|청룡관|봉사관|보람관",
    "t": "생활관 택배 보관함은 시험 기간이 되면 간식 상자로 가득해요.",
    "en": "During exams the dorm parcel lockers fill up with snack boxes."
+  },
+  {
+   "rx": "^공대 [0-9]+호관$|공대2A호관",
+   "t": "공대 건물 사이 지름길을 알면 2학년이에요. 저는 아직 지도 앱 켜요.",
+   "en": "Knowing the shortcuts between engineering buildings makes you a sophomore. I still open the map app."
+  },
+  {
+   "rx": "^정보센터$",
+   "t": "밥센터 앞은 점심 무렵이면 누구 기다리는 사람들로 꽉 차요.",
+   "en": "Around lunchtime the front of the Bap Center is full of people waiting for someone."
+  },
+  {
+   "rx": "글로벌프라자",
+   "t": "글로벌플라자 높은 층에서 내려다보면 캠퍼스가 한눈에 들어와요.",
+   "en": "From the upper floors of the Global Plaza you can take in the whole campus."
+  },
+  {
+   "rx": "^인문대학$",
+   "t": "인문대 앞 벤치에서 시 한 편 외우는 사람을 봤어요. 과제였겠죠.",
+   "en": "I saw someone memorizing a poem on a bench outside the humanities college. Homework, probably."
+  },
+  {
+   "rx": "^사회과학대학$|^경상대학$",
+   "t": "조별 과제 회의는 왜 늘 저녁 일곱 시에 잡힐까요. 다들 그 시간만 비나 봐요.",
+   "en": "Why are group project meetings always at 7 p.m.? Must be the only time everyone is free."
+  },
+  {
+   "rx": "^자연과학대학$|^제1과학관$|^제2과학관$|^화학관$|^생물학관$",
+   "t": "과학관 실험이 끝나면 백양로 그늘 아래로 바로 나가요. 그게 제 보상이에요.",
+   "en": "After a science lab I head straight under the Baegyangno shade. That's my reward."
+  },
+  {
+   "rx": "^예술대학$",
+   "t": "예술대학 쪽에선 늘 악기 소리가 조금씩 새어 나와요. 지나갈 때마다 다른 곡이에요.",
+   "en": "A little music always leaks out of the art college. A different piece every time I pass."
+  },
+  {
+   "rx": "^수의과대학$|수의과대학부속병원",
+   "t": "수의대 앞을 지나면 진료받으러 온 강아지랑 눈이 마주쳐요. 서로 긴장해요.",
+   "en": "Walking past the vet school I lock eyes with a dog waiting for a checkup. We're both nervous."
+  },
+  {
+   "rx": "농업생명과학관|^농대[0-9]호관$|^농대 3호관$",
+   "t": "농대 실습 밭에서 키운 채소는 맛이 남달라요. 내 손으로 키워서 그런가 봐요.",
+   "en": "Vegetables from the agriculture practice fields taste different. Maybe because I grew them myself."
+  },
+  {
+   "rx": "경북대학교 대강당",
+   "t": "대강당에서 입학식 하던 날이 엊그제 같은데 벌써 졸업 사진을 찍어요.",
+   "en": "It feels like yesterday I sat in the auditorium for the entrance ceremony, and now I'm taking graduation photos."
+  },
+  {
+   "rx": "대운동장",
+   "t": "대운동장 트랙을 저녁에 돌면 동네 어르신들이 저보다 빨라요.",
+   "en": "Walking the main field track in the evening, the neighborhood elders outpace me."
   }
  ],
  "seasons": [
