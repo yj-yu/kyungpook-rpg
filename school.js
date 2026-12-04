@@ -235,3 +235,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus l
 ] }, window.SCHOOL.shuttle || {});
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["납작만두", "Flat dumplings (Daegu style)", "🥟", 1.15, 120], ["따로국밥", "Daegu spicy beef soup with rice on the side", "🍲", 1.14, 170]];
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 학교 소식 기사에서 본관은 1960년 석조 5층, 대강당은 붉은 벽돌 외관에 정면만 유리로 바꿈, 글로벌플라자는 고층 신축. 나머지는 섞기(자료 적음)
+window.SCHOOL.facades = { mix: {brick:.45, ribbon:.4, stone:.1, glass:.05}, names: [["^본관$","stone"], ["대강당","brick"], ["중앙도서관","stone"], ["글로벌플라자","glass"], ["융합교육정보관|IT융복합관","glass"], ["박물관","stone"]], tint: {brick:"#ffffff"} };
