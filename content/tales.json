@@ -219,6 +219,70 @@
     "n": "A Pause in the City",
     "intro": "Even in the middle of Daegu, campus has plenty of places to breathe. A trail of pavilion floors, gardens and lawns."
    }
+  },
+  {
+   "id": "weather",
+   "icon": "🌡️",
+   "n": "날씨를 재던 언덕",
+   "intro": "학교 동쪽 신암동에는 대구의 날씨를 재던 기상대가 80년 가까이 있었다. 학교 과학관에서 옛 기상대 자리를 지나 강가까지 걸으며 대구 날씨 기록이 어디서 나왔는지 따라가 보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "near": "^자연과학대학$"
+     },
+     "n": "자연과학대학",
+     "t": "2015년 지질학, 천문대기, 해양 세 학과가 지구시스템과학부 하나로 묶였다. 땅, 바다, 대기, 우주를 한 학부에서 배우는 곳으로 소개되었고, 대기과학 전공은 기상 레이더와 위성 자료 읽는 법을 배운다.",
+     "en": {
+      "n": "College of Natural Sciences",
+      "t": "In 2015 geology, astronomy and atmospheric science, and oceanography merged into one School of Earth System Sciences, covering land, sea, air and space. Atmospheric science students learn to read weather radar and satellite data."
+     }
+    },
+    {
+     "at": {
+      "area": "^기상대기념공원$"
+     },
+     "n": "기상대기념공원",
+     "t": "1907년 대구에 생긴 기상대는 1934년 이곳 신암동으로 옮겨 왔다. 그 무렵엔 낮은 언덕 들판이라 둘레 건물에 바람과 볕이 가리지 않았다. 지금은 공원 이름에 그 시절이 남았다.",
+     "en": {
+      "n": "Weather Station Memorial Park",
+      "t": "Daegu's weather station, set up in 1907, moved here to Sinam-dong in 1934. Back then it was an open low hill, so no buildings blocked the wind or sun. Today only the park's name remembers it."
+     }
+    },
+    {
+     "at": {
+      "area": "^신천 강변공원$",
+      "poi": "^복현$"
+     },
+     "n": "신천 강변",
+     "t": "기상대는 2013년, 77년 만에 금호강 가까운 효목동 새 청사로 옮겼다. 이듬해 11월 그 곁에 국립대구기상과학관이 문을 열었다. 이 신천 물도 북쪽으로 흘러 금호강에 닿는다.",
+     "en": {
+      "n": "Sincheon Riverside",
+      "t": "In 2013, after 77 years, the station moved to a new building in Hyomok-dong near the Geumho River. The next November the National Daegu Science Museum of Meteorology opened beside it. The Sincheon flowing here also runs north into the Geumho."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "대구 기상대가 신암동으로 옮겨 온 해는?",
+    "o": [
+     "1934년",
+     "1907년",
+     "2013년"
+    ],
+    "a": 0,
+    "en": {
+     "q": "In what year did Daegu's weather station move to Sinam-dong?",
+     "o": [
+      "1934",
+      "1907",
+      "2013"
+     ]
+    }
+   },
+   "en": {
+    "n": "The Hill That Measured the Weather",
+    "intro": "For almost 80 years, Daegu's weather was measured in Sinam-dong just east of campus. Walk from the science building past the old station site to the river and trace where Daegu's weather records came from."
+   }
   }
  ],
  "finds": [
@@ -371,6 +435,21 @@
     "d": "A tiny glow from IT building lights that never go out, even at dawn.",
     "h": "A numbered building with lights on before dawn"
    }
+  },
+  {
+   "id": "vane",
+   "icon": "🌬️",
+   "n": "풍향계 날개",
+   "d": "바람 방향을 재는 프로펠러 풍향계의 날개. 풍향계는 땅에서 10m 높이에 단다.",
+   "h": "옛 기상대 자리 공원 둘레",
+   "at": {
+    "area": "^기상대기념공원$"
+   },
+   "en": {
+    "n": "Wind vane blade",
+    "d": "A blade from a propeller wind vane. Wind vanes are mounted 10 m above the ground.",
+    "h": "Around the park on the old weather station site"
+   }
   }
  ],
  "folks": [
@@ -522,6 +601,39 @@
      "In May the Daedongje stage goes up here. Other days it belongs to evening runners.",
      "In a Daegu summer you can only run after sunset. Daytime is brutal.",
      "Someone dropped a Hobanu badge on the track. If something sparkles while you run, that's it."
+    ]
+   }
+  },
+  {
+   "id": "atmos",
+   "icon": "🛰️",
+   "n": "대기과학 전공 학생",
+   "role": "아침마다 하늘 사진을 찍어 두는 3학년",
+   "at": {
+    "near": "^자연과학대학$"
+   },
+   "trail": "weather",
+   "find": "vane",
+   "lines": [
+    "오늘 구름 봤어요? 저는 아침마다 같은 자리에서 하늘을 찍어요. 숙제는 아닌데 버릇이 됐어요.",
+    "대구 날씨 기록은 오랫동안 학교 동쪽 신암동 기상대에서 쟀대요. 지금은 공원이 됐고요.",
+    "거기 어딘가에 풍향계 날개가 반짝인다는 소문이 있어요. 바람 방향 재는 그거요."
+   ],
+   "after": [
+    "다녀왔군요. 기상대가 금호강 쪽으로 옮긴 뒤에도 이름은 공원에 남았죠.",
+    "예보가 틀리면 다들 기상청 탓을 하는데, 저는 이제 그 마음 반만 알아요. 나머지 반은 시험 보고 알겠죠."
+   ],
+   "en": {
+    "n": "Atmospheric science student",
+    "role": "A junior who photographs the sky every morning",
+    "lines": [
+     "Did you see the clouds today? I shoot the sky from the same spot every morning. Not homework, just a habit now.",
+     "For a long time Daegu's weather was measured at the station in Sinam-dong, east of campus. It's a park now.",
+     "Rumor says a wind vane blade sparkles somewhere there. The thing that tells wind direction."
+    ],
+    "after": [
+     "You went. Even after the station moved toward the Geumho River, its name stayed with the park.",
+     "When forecasts miss, everyone blames the weather service. I understand half of that now. The other half I'll learn at exam time."
     ]
    }
   }
