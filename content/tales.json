@@ -283,6 +283,80 @@
     "n": "The Hill That Measured the Weather",
     "intro": "For almost 80 years, Daegu's weather was measured in Sinam-dong just east of campus. Walk from the science building past the old station site to the river and trace where Daegu's weather records came from."
    }
+  },
+  {
+   "id": "sincheon",
+   "icon": "🏞️",
+   "n": "신천은 정말 새 내일까",
+   "intro": "학교 서쪽을 흐르는 신천은 이름이 '새 내'라는 뜻이다. 옛날 물길을 돌려 새로 낸 내라서 그렇다는 이야기가 널리 퍼져 있다. 그런데 옛 지도를 펼친 연구는 다른 답을 내놓았다. 이야기와 근거를 견주며 걸어 보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "area": "^신천$"
+     },
+     "n": "널리 알려진 이야기",
+     "t": "조선 정조 때인 1778년, 고을 관리가 홍수를 막으려고 둑을 쌓고 물길을 돌렸다. 그래서 새로 생긴 내라 신천(新川)이라 부른다는 이야기로, 오래 전해 왔다.",
+     "en": {
+      "n": "The well-known story",
+      "t": "The story goes that in 1778, under King Jeongjo, a local official built a dike to stop floods and diverted the stream, so the new channel was called Sincheon, 'new stream'. It has been told for a long time."
+     }
+    },
+    {
+     "at": {
+      "area": "^신천 강변공원$"
+     },
+     "n": "이름의 다른 풀이",
+     "t": "이름 풀이는 하나가 아니다. 우리말 '새내'를 한자로 옮기다 새 신(新) 자가 붙었다는 풀이도 있다. 이름만 보고 물길의 나이를 짐작하기는 어렵다.",
+     "en": {
+      "n": "Another reading of the name",
+      "t": "There's more than one reading of the name. Another explanation is that the native word 'Saenae' picked up the character for 'new' when it was written in Chinese characters. You can't judge a stream's age from its name alone."
+     }
+    },
+    {
+     "at": {
+      "near": "^경북대학교 중앙도서관$"
+     },
+     "n": "옛 지도를 펼치면",
+     "t": "2004년 한 연구는 옛 문헌과 옛 지도를 견주어 보았다. 1778년 전에 신천이 대구 시내 한가운데로 흘렀다는 근거는 없었고, 신천 물길은 역사 시대 내내 거의 그대로였다고 결론지었다. 시내를 흐르던 대구천은 앞산 골짜기에서 시작한 다른 내였고 일제강점기에 말라 사라졌다.",
+     "en": {
+      "n": "Unfolding the old maps",
+      "t": "A 2004 study compared old documents and historical maps. It found no evidence that Sincheon ran through central Daegu before 1778 and concluded that its channel had barely changed throughout recorded history. The Daegucheon that once crossed downtown was a separate stream rising in the valleys of Apsan, and it dried up and vanished during the Japanese colonial period."
+     }
+    },
+    {
+     "at": {
+      "poi": "^경대교$"
+     },
+     "n": "물을 거꾸로 올려 보내다",
+     "t": "신천은 한때 물이 말라 바닥이 드러나곤 했다. 1994년부터 1997년까지 하류 하수처리장 옆에 펌프를 놓고 하루 5만 톤의 물을 9.1km 관으로 상류까지 올려 보내 내가 다시 흐르게 했다. 나중에 서울 청계천도 같은 방법으로 물을 끌어왔다.",
+     "en": {
+      "n": "Sending water back upstream",
+      "t": "Sincheon used to run dry and show its bed. From 1994 to 1997, pumps were installed next to a downstream treatment plant to send 50,000 tons of water a day upstream through a 9.1 km pipe, and the stream flowed again. Seoul's Cheonggyecheon later borrowed the same method."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "2004년 옛 지도 연구가 내린 신천 물길에 대한 결론은?",
+    "o": [
+     "역사 시대 내내 거의 그대로였다",
+     "1778년에 처음 생겼다",
+     "시내 한가운데로 흐르다 옮겨 갔다"
+    ],
+    "a": 0,
+    "en": {
+     "q": "What did the 2004 historical map study conclude about Sincheon's channel?",
+     "o": [
+      "It barely changed throughout recorded history",
+      "It was first created in 1778",
+      "It moved away from downtown"
+     ]
+    }
+   },
+   "en": {
+    "n": "Is Sincheon Really a New Stream?",
+    "intro": "The Sincheon west of campus has a name meaning 'new stream', and a popular story says it was a channel dug long ago. But a study of old maps came up with a different answer. Walk and weigh the story against the evidence."
+   }
   }
  ],
  "finds": [
