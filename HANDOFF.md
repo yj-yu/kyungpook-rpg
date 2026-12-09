@@ -63,3 +63,8 @@
 
 ## 캠퍼스 랜드마크
 - `campus-landmarks.js` + `SCHOOL.landmarks`: 정문, 시계탑, 석탑, 조형물 등 대표 랜드마크를 실제 OSM 자리에. 자세한 것은 `docs/LANDMARKS.md`.
+
+
+## 2026-12-09 공용 캐릭터 승차 회전 회귀 (RIG-004)
+- DGIST 검증판의 avatar/회귀 검사 3개 파일만 이식. 경북대 기존 Three/loader/89개 avatar-assets, player/net, test runner 동일 SHA 확인. 경북대 실제 GLB 격리 검사에서 이전 repeat 0 drift 0.5366223274177674 실패, 수정 7200 단언 통과. 기존 학교별 서버/승하차 검사와 workflow 유지, 새 검사 경로만 트리거에 추가.
+- 자체 PC/mobile QA 및 Pages 결과는 Actions에서 확인해야 하며 공개 화면 직접 조작, 실기기 FPS, 실서버 다중 클라이언트는 미검증. 공용 큐: https://github.com/yj-yu/univ-rpg/blob/main/docs/WORK-QUEUE.md
